@@ -1,0 +1,2203 @@
+{
+  "site": {
+    "title": "老王导航-个人专属导航页-Navitem",
+    "description": "个人导航页面，提供常用网站链接和工具集合，让您快速访问常用资源",
+    "keywords": "导航,书签,常用网站,工具集合,个人导航,快速访问"
+  },
+  "menus": [
+    {
+      "id": 1,
+      "name": "Home",
+      "order": 1,
+      "cards": [
+        {
+          "id": 1,
+          "title": "Notification",
+          "url": "https://notification.eooce.xx.kg",
+          "logo": "https://img.icons8.com/ios-filled/150/228BE6/reminders.png",
+          "desc": "通知管理系统"
+        },
+        {
+          "id": 2,
+          "title": "Youtube",
+          "url": "https://www.youtube.com",
+          "logo": "https://img.icons8.com/ios-filled/100/ff1d06/youtube-play.png",
+          "desc": "全球最大的视频社区"
+        },
+        {
+          "id": 3,
+          "title": "Gmail",
+          "url": "https://mail.google.com",
+          "logo": "https://img.icons8.com/fluency/48/gmail-new.png",
+          "desc": ""
+        },
+        {
+          "id": 4,
+          "title": "GitHub",
+          "url": "https://github.com",
+          "logo": "https://img.icons8.com/ios-filled/50/github.png",
+          "desc": "全球最大的代码托管平台"
+        },
+        {
+          "id": 5,
+          "title": "IPtest",
+          "url": "https://iptest.us",
+          "logo": "https://flies.66677.xyz/download/pictures/iptest.png",
+          "desc": "ip纯净度检测"
+        },
+        {
+          "id": 6,
+          "title": "Cloudflare",
+          "url": "https://dash.cloudflare.com",
+          "logo": "https://img.icons8.com/external-tal-revivo-color-tal-revivo/50/external-cloudflare-provides-content-delivery-network-services-ddos-mitigation-logo-color-tal-revivo.png",
+          "desc": "全球最大的cdn服务商"
+        },
+        {
+          "id": 7,
+          "title": "自动访问系统",
+          "url": "https://matte.ct8.pl",
+          "logo": "https://matte.ct8.pl/favicon.ico",
+          "desc": "自动访问系统"
+        },
+        {
+          "id": 8,
+          "title": "Huggingface",
+          "url": "https://huggingface.co",
+          "logo": "https://img.icons8.com/fluency/48/hugging-face_app.png",
+          "desc": "全球最大的开源模型托管平台"
+        },
+        {
+          "id": 9,
+          "title": "ITDOG - 在线ping",
+          "url": "https://www.itdog.cn/tcping",
+          "logo": "https://www.itdog.cn/favicon.ico",
+          "desc": "在线tcping"
+        },
+        {
+          "id": 10,
+          "title": "IPPure",
+          "url": "https://ippure.com",
+          "logo": "https://ippure.com/favicon.ico",
+          "desc": "ip检测"
+        },
+        {
+          "id": 11,
+          "title": "浏览器指纹",
+          "url": "https://www.browserscan.net/zh",
+          "logo": "https://www.browserscan.net/favicon-32x32.png",
+          "desc": "浏览器指纹查询"
+        },
+        {
+          "id": 12,
+          "title": "nezha面板",
+          "url": "https://ssss.nyc.mn",
+          "logo": "https://nezha.wiki/logo.png",
+          "desc": "nezha面板"
+        },
+        {
+          "id": 13,
+          "title": "Api测试",
+          "url": "https://hoppscotch.io",
+          "logo": "https://hoppscotch.io/favicon.ico",
+          "desc": "在线api测试工具"
+        },
+        {
+          "id": 14,
+          "title": "域名检查",
+          "url": "https://who.cx",
+          "logo": "https://who.cx/favicon.ico",
+          "desc": "域名可用性查询"
+        },
+        {
+          "id": 15,
+          "title": "域名比价",
+          "url": "https://www.nazhumi.com",
+          "logo": "https://www.nazhumi.com/favicon.ico",
+          "desc": "域名价格比较"
+        },
+        {
+          "id": 16,
+          "title": "NodeSeek",
+          "url": "https://www.nodeseek.com",
+          "logo": "https://www.nodeseek.com/static/image/favicon/favicon-32x32.png",
+          "desc": "主机论坛"
+        },
+        {
+          "id": 17,
+          "title": "Linux do",
+          "url": "https://linux.do",
+          "logo": "https://linux.do/uploads/default/optimized/3X/9/d/9dd49731091ce8656e94433a26a3ef36062b3994_2_32x32.png",
+          "desc": "新的理想型社区"
+        },
+        {
+          "id": 18,
+          "title": "在线音乐",
+          "url": "https://music.eooce.com",
+          "logo": "https://p3.music.126.net/tBTNafgjNnTL1KlZMt7lVA==/18885211718935735.jpg",
+          "desc": "在线音乐"
+        },
+        {
+          "id": 19,
+          "title": "Nodeloc",
+          "url": "https://www.nodeloc.com",
+          "logo": "https://www.nodeloc.com/uploads/default/original/3X/d/2/d2dbcb2628506da9299792c1d422c58c0f185528.svg",
+          "desc": "Nodeloc论坛"
+        },
+        {
+          "id": 20,
+          "title": "Moontv",
+          "url": "https://moontv.cfapps.jp10.hana.ondemand.com",
+          "logo": "https://moontv.cfapps.jp10.hana.ondemand.com/favicon.ico",
+          "desc": "Moontv"
+        },
+        {
+          "id": 21,
+          "title": "订阅转换",
+          "url": "https://sublink.eooce.com",
+          "logo": "https://img.icons8.com/color/96/link--v1.png",
+          "desc": "最好用的订阅转换工具"
+        },
+        {
+          "id": 22,
+          "title": "webssh",
+          "url": "https://ssh.eooce.com",
+          "logo": "https://img.icons8.com/fluency/240/ssh.png",
+          "desc": "最好用的webssh终端管理工具"
+        },
+        {
+          "id": 23,
+          "title": "文件快递柜",
+          "url": "https://filebox.nnuu.nyc.mn",
+          "logo": "https://img.icons8.com/nolan/256/document.png",
+          "desc": "文件输出分享"
+        },
+        {
+          "id": 24,
+          "title": "真实地址生成",
+          "url": "https://address.nnuu.nyc.mn",
+          "logo": "https://static11.meiguodizhi.com/favicon.ico",
+          "desc": "基于当前ip生成真实的地址"
+        }
+      ],
+      "subMenus": []
+    },
+    {
+      "id": 2,
+      "name": "Ai-stuff",
+      "order": 2,
+      "cards": [
+        {
+          "id": 25,
+          "title": "ChatGPT",
+          "url": "https://chat.openai.com",
+          "logo": "https://img.icons8.com/ios/100/FFFFFF/chatgpt.png",
+          "desc": "OpenAI官方AI对话"
+        },
+        {
+          "id": 26,
+          "title": "Claude",
+          "url": "https://claude.ai",
+          "logo": "https://img.icons8.com/fluency/240/claude-ai.png",
+          "desc": "Anthropic Claude AI"
+        },
+        {
+          "id": 27,
+          "title": "Deepseek",
+          "url": "https://www.deepseek.com",
+          "logo": "https://cdn.deepseek.com/chat/icon.png",
+          "desc": "Deepseek AI搜索"
+        },
+        {
+          "id": 28,
+          "title": "Google Gemini",
+          "url": "https://gemini.google.com",
+          "logo": "https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg",
+          "desc": "Google Gemini大模型"
+        },
+        {
+          "id": 29,
+          "title": "阿里千问",
+          "url": "https://chat.qwenlm.ai",
+          "logo": "https://g.alicdn.com/qwenweb/qwen-ai-fe/0.0.11/favicon.ico",
+          "desc": "阿里云千问大模型"
+        },
+        {
+          "id": 30,
+          "title": "Kimi",
+          "url": "https://www.kimi.com",
+          "logo": "https://www.kimi.com/favicon.ico",
+          "desc": "月之暗面Moonshot AI"
+        },
+        {
+          "id": 56,
+          "title": "问小白",
+          "url": "https://www.wenxiaobai.com/chat",
+          "logo": "https://wy-static.wenxiaobai.com/wenxiaobai-web/production/3.12.14/_next/static/media/new_favicon.6d31cfe4.png",
+          "desc": "Deepseek三方平台"
+        },
+        {
+          "id": 57,
+          "title": "Genspark",
+          "url": "https://www.genspark.ai/agents?type=moa_chat",
+          "logo": "https://www.genspark.ai/agents?type=moa_chat/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 58,
+          "title": "AkashChat",
+          "url": "https://chat.akash.network",
+          "logo": "https://chat.akash.network/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 59,
+          "title": "V0",
+          "url": "https://v0.dev/chat",
+          "logo": "https://v0.dev/assets/icon-light-32x32.png",
+          "desc": "Vercel旗下前端Ai编程工具"
+        },
+        {
+          "id": 60,
+          "title": "Same",
+          "url": "https://same.new",
+          "logo": "https://same.new/favicon.ico",
+          "desc": "Ai快速仿站"
+        },
+        {
+          "id": 61,
+          "title": "响指HaiSnap",
+          "url": "https://www.haisnap.com",
+          "logo": "https://www.haisnap.com/favicon.ico",
+          "desc": "人人都能创造的AI零代码应用平台"
+        },
+        {
+          "id": 62,
+          "title": "Readdy",
+          "url": "https://readdy.ai",
+          "logo": "https://static.readdy.ai/web/favicon-180.png",
+          "desc": ""
+        },
+        {
+          "id": 63,
+          "title": "Openrouter",
+          "url": "https://openrouter.ai",
+          "logo": "https://openrouter.ai/favicon.ico",
+          "desc": "开放api平台"
+        },
+        {
+          "id": 64,
+          "title": "Manus",
+          "url": "https://manus.im",
+          "logo": "https://manus.im/icon.png",
+          "desc": "全场景Ai Agent"
+        },
+        {
+          "id": 65,
+          "title": "Perplexity",
+          "url": "https://www.perplexity.ai",
+          "logo": "https://www.perplexity.ai/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 66,
+          "title": "Grok",
+          "url": "https://grok.com",
+          "logo": "https://img.icons8.com/ios-filled/50/grok.png",
+          "desc": "马斯克出品的Ai"
+        },
+        {
+          "id": 67,
+          "title": "Copilot",
+          "url": "https://copilot.microsoft.com",
+          "logo": "https://copilot.microsoft.com/favicon.ico",
+          "desc": "微软旗下Ai"
+        },
+        {
+          "id": 68,
+          "title": "magpie",
+          "url": "https://usemagpie.ai/zh/",
+          "logo": "https://usemagpie.ai/img/magpie-small.svg",
+          "desc": "大模型统一网关"
+        },
+        {
+          "id": 69,
+          "title": "文心一言",
+          "url": "https://yiyan.baidu.com",
+          "logo": "https://eb-static.cdn.bcebos.com/logo/favicon.ico",
+          "desc": "百度旗下ai聊天助手"
+        },
+        {
+          "id": 70,
+          "title": "Jules",
+          "url": "https://jules.google.com",
+          "logo": "https://www.gstatic.com/labs-code/code-app/favicon-48x48.png",
+          "desc": "Google旗下ai管理github项目"
+        },
+        {
+          "id": 72,
+          "title": "硅基流动",
+          "url": "https://cloud.siliconflow.cn",
+          "logo": "https://cloud.siliconflow.cn/favicon.ico",
+          "desc": "免费的大模型api平台"
+        },
+        {
+          "id": 73,
+          "title": "Kilo Code",
+          "url": "https://www.kilocode.ai",
+          "logo": "https://www.kilocode.ai/favicon.ico",
+          "desc": "亚马逊旗下ai编程工具"
+        },
+        {
+          "id": 74,
+          "title": "Cursor",
+          "url": "https://cursor.com",
+          "logo": "https://cursor.com/favicon.ico",
+          "desc": "目前很受欢迎的ai编程工具"
+        },
+        {
+          "id": 118,
+          "title": "Ai一键换脸",
+          "url": "https://imgai.ai/zh",
+          "logo": "https://imgai.ai/zh/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 119,
+          "title": "Aippt",
+          "url": "https://www.aippt.cn",
+          "logo": "https://www.aippt.cn/_nuxt/highlight-2.Bb1q-DtW.webp",
+          "desc": ""
+        },
+        {
+          "id": 132,
+          "title": "Ai照片修复",
+          "url": "https://picwish.cn/photo-enhancer",
+          "logo": "https://qncdn.aoscdn.com/astro/picwish/_astro/favicon@30w.61721eae.png",
+          "desc": "Ai照片修复"
+        },
+        {
+          "id": 138,
+          "title": "Bolt",
+          "url": "https://bolt.new",
+          "logo": "https://bolt.new/static/favicon.svg",
+          "desc": "Ai前端生成"
+        },
+        {
+          "id": 139,
+          "title": "Llamacoder",
+          "url": "https://llamacoder.together.ai",
+          "logo": "https://llamacoder.together.ai/favicon.ico",
+          "desc": "Ai生成app"
+        },
+        {
+          "id": 140,
+          "title": "Codia",
+          "url": "https://codia.ai",
+          "logo": "https://codia.ai/favicon.ico",
+          "desc": "截图转设计图"
+        }
+      ],
+      "subMenus": []
+    },
+    {
+      "id": 3,
+      "name": "Cloud",
+      "order": 3,
+      "cards": [
+        {
+          "id": 31,
+          "title": "阿里云",
+          "url": "https://www.aliyun.com",
+          "logo": "https://img.alicdn.com/tfs/TB1_ZXuNcfpK1RjSZFOXXa6nFXa-32-32.ico",
+          "desc": "阿里云官网"
+        },
+        {
+          "id": 32,
+          "title": "腾讯云",
+          "url": "https://console.tencentcloud.com",
+          "logo": "https://console.tencentcloud.com/favicon.ico",
+          "desc": "腾讯云国际版官网"
+        },
+        {
+          "id": 33,
+          "title": "甲骨文云",
+          "url": "https://cloud.oracle.com",
+          "logo": "https://cloud.oracle.com/favicon.ico",
+          "desc": "Oracle Cloud提供永久免费的4核24g云服务器"
+        },
+        {
+          "id": 34,
+          "title": "亚马逊云",
+          "url": "https://aws.amazon.com",
+          "logo": "https://img.icons8.com/nolan/64/amazon-web-services.png",
+          "desc": "Amazon AWS提供免费1年的vps"
+        },
+        {
+          "id": 35,
+          "title": "DigitalOcean",
+          "url": "https://www.digitalocean.com",
+          "logo": "https://www.digitalocean.com/_next/static/media/apple-touch-icon.d7edaa01.png",
+          "desc": "DigitalOcean提供免费2个月的vps"
+        },
+        {
+          "id": 36,
+          "title": "Vultr",
+          "url": "https://www.vultr.com",
+          "logo": "https://www.vultr.com/favicon.ico",
+          "desc": "Vultr提供免费1年的vps"
+        },
+        {
+          "id": 75,
+          "title": "谷歌云",
+          "url": "https://cloud.google.com",
+          "logo": "https://cloud.google.com/favicon.ico",
+          "desc": "Google云提供免费3个月的vps"
+        },
+        {
+          "id": 76,
+          "title": "Azure",
+          "url": "https://azure.microsoft.com/zh-cn/free/",
+          "logo": "https://azure.microsoft.com/zh-cn/free/favicon.ico",
+          "desc": "微软提供免费1年的vps"
+        },
+        {
+          "id": 77,
+          "title": "Linode",
+          "url": "https://www.linode.com",
+          "logo": "https://www.linode.com/favicon.ico",
+          "desc": "免费2个月(易风控)"
+        },
+        {
+          "id": 78,
+          "title": "Cloudcone",
+          "url": "https://app.cloudcone.com",
+          "logo": "https://cloudcone.com/wp-content/uploads/2017/06/cropped-logo-2-32x32.png",
+          "desc": "10$每年的廉价vps"
+        },
+        {
+          "id": 79,
+          "title": "Dartnode",
+          "url": "https://dartnode.com",
+          "logo": "https://dartnode.com/assets/dash/images/brand/favicon.png",
+          "desc": "开源项目可申请的永久免费vps"
+        },
+        {
+          "id": 80,
+          "title": "DMIT",
+          "url": "https://www.dmit.io",
+          "logo": "https://www.dmit.io/favicon.ico",
+          "desc": "优质vps线路"
+        },
+        {
+          "id": 81,
+          "title": "Bandwagonhost",
+          "url": "https://bandwagonhost.com",
+          "logo": "https://cdn.nodeimage.com/i/sOjwSRMxgDFDmei6uJxngdPXTF8aeNxP.png",
+          "desc": "CN2-GIA优质线路"
+        },
+        {
+          "id": 82,
+          "title": "Racknerd",
+          "url": "https://my.racknerd.com",
+          "logo": "https://my.racknerd.com/templates/racknerdv851/files/favicon.png",
+          "desc": "10$每年的廉价vps"
+        },
+        {
+          "id": 83,
+          "title": "Atlantic",
+          "url": "https://cloud.atlantic.net/",
+          "logo": "https://cloud.atlantic.net/favicon.ico",
+          "desc": "免费1年的vps(易风控)"
+        },
+        {
+          "id": 84,
+          "title": "Lightnode",
+          "url": "https://www.lightnode.com",
+          "logo": "https://www.lightnode.com/favicon.ico",
+          "desc": "冷门区域vps"
+        },
+        {
+          "id": 85,
+          "title": "ishosting",
+          "url": "https://www.ishosting.com",
+          "logo": "https://ishosting.com/meta/landing/favicon-48x48.png",
+          "desc": "地区多的vps"
+        },
+        {
+          "id": 86,
+          "title": "Diylink",
+          "url": "https://console.diylink.net",
+          "logo": "https://console.diylink.net/favicon.ico",
+          "desc": "套壳google和aws的vps"
+        },
+        {
+          "id": 107,
+          "title": "IBM",
+          "url": "https://linuxone.cloud.marist.edu",
+          "logo": "https://img.icons8.com/ios/50/FAB005/ibm.png",
+          "desc": "免费4个月vps(需住宅ip注册)"
+        },
+        {
+          "id": 108,
+          "title": "Sharon",
+          "url": "https://whmcs.sharon.io",
+          "logo": "https://framerusercontent.com/images/lvXR2x1W2bqvDhYmE8IQ1jHFv3Q.png",
+          "desc": "优质3网优化线路"
+        },
+        {
+          "id": 109,
+          "title": "Alice",
+          "url": "https://alicenetworks.net/",
+          "logo": "https://img.icons8.com/cute-clipart/64/a.png",
+          "desc": ""
+        },
+        {
+          "id": 142,
+          "title": "Yxvm",
+          "url": "https://yxvm.com",
+          "logo": "https://cdn.nodeimage.com/i/iz5EGYyDLI5qBkNr2nTsSLxMHrqR6MSS.webp",
+          "desc": ""
+        },
+        {
+          "id": 143,
+          "title": "Cloudforest",
+          "url": "https://cloud.cloudforest.ro",
+          "logo": "https://cloudforest.ro/wp-content/uploads/2024/01/cropped-android-chrome-192x192-1-32x32.png",
+          "desc": "罗马尼亚免费1个月vps"
+        },
+        {
+          "id": 144,
+          "title": "华为云",
+          "url": "https://huaweicloud.com/",
+          "logo": "https://huaweicloud.com/favicon.ico",
+          "desc": "华为提供永久免费的云开发主机"
+        }
+      ],
+      "subMenus": []
+    },
+    {
+      "id": 8,
+      "name": "Container",
+      "order": 4,
+      "cards": [
+        {
+          "id": 93,
+          "title": "Koyeb",
+          "url": "https://app.koyeb.com",
+          "logo": "https://app.koyeb.com/favicon.ico",
+          "desc": "免费容器(注册需干净的ip，无需绑卡)"
+        },
+        {
+          "id": 94,
+          "title": "Render",
+          "url": "https://dashboard.render.com",
+          "logo": "https://dashboard.render.com/favicon-light.png",
+          "desc": "免费容器(注册需干净的ip，无需绑卡)"
+        },
+        {
+          "id": 95,
+          "title": "Fly",
+          "url": "https://fly.io",
+          "logo": "https://fly.io/phx/ui/images/favicon/favicon-595d1312b35dfe32838befdf8505515e.ico?vsn=d",
+          "desc": "免费容器(注册需绑卡)"
+        },
+        {
+          "id": 96,
+          "title": "Northflank",
+          "url": "https://app.northflank.com",
+          "logo": "https://app.northflank.com/favicon.ico",
+          "desc": "免费容器(注册需绑卡)"
+        },
+        {
+          "id": 97,
+          "title": "Choreo",
+          "url": "https://console.choreo.dev",
+          "logo": "https://console.choreo.dev/favicon.ico",
+          "desc": "免费容器(无需绑卡)"
+        },
+        {
+          "id": 98,
+          "title": "Railway",
+          "url": "https://railway.com",
+          "logo": "https://railway.com/favicon.ico",
+          "desc": "免费1个月容器(注册需干净的ip，无需绑卡，到期可注销后重复注册)"
+        },
+        {
+          "id": 99,
+          "title": "Galaxycloud",
+          "url": "https://beta.galaxycloud.app",
+          "logo": "https://beta.galaxycloud.app/favicon.ico?v2",
+          "desc": "免费容器(无需绑卡)"
+        },
+        {
+          "id": 100,
+          "title": "Azure容器",
+          "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0144p",
+          "logo": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0144p/favicon.ico",
+          "desc": "微软免费容器(可以创建10个，az200或edu邮箱注册)"
+        },
+        {
+          "id": 101,
+          "title": "Codered",
+          "url": "https://app.codered.cloud",
+          "logo": "https://app.codered.cloud/static/core/img/favicon.png",
+          "desc": "免费Django框架容器(需isp环境注册)"
+        },
+        {
+          "id": 102,
+          "title": "Shuttle",
+          "url": "https://console.shuttle.dev",
+          "logo": "https://console.shuttle.dev/favicon.ico",
+          "desc": "免费的rust容器"
+        },
+        {
+          "id": 103,
+          "title": "Serv00",
+          "url": "https://www.serv00.com",
+          "logo": "https://www.serv00.com/static/ct8/img/logo.jpg",
+          "desc": "免费的波兰容器(目前已停止注册)"
+        },
+        {
+          "id": 104,
+          "title": "CT8",
+          "url": "https://www.ct8.pl",
+          "logo": "https://www.ct8.pl/static/ct8/img/logo.jpg",
+          "desc": "Serv00同款(不定期开放注册)"
+        },
+        {
+          "id": 105,
+          "title": "Claw",
+          "url": "https://console.run.claw.cloud/signin?link=FZHSTH7HEBTU",
+          "logo": "https://console.run.claw.cloud/signin?link=FZHSTH7HEBTU/favicon.ico",
+          "desc": "免费容器(半年以上的github账户每月免费5$)"
+        },
+        {
+          "id": 106,
+          "title": "Cloudcat",
+          "url": "https://cloud.cloudcat.one",
+          "logo": "https://cloud.cloudcat.one/favicon.ico",
+          "desc": "Claw同款免费容器(每月免费5$)"
+        },
+        {
+          "id": 110,
+          "title": "Huggingface",
+          "url": "https://huggingface.co",
+          "logo": "https://huggingface.co/favicon.ico",
+          "desc": "开源模型社区(免费的space)"
+        },
+        {
+          "id": 111,
+          "title": "Alwaysdata",
+          "url": "https://admin.alwaysdata.com",
+          "logo": "https://static.alwaysdata.com/media/reseller/1/theme/favicon_kfxZA8s.png",
+          "desc": "免费容器(干净ip注册免绑卡)"
+        },
+        {
+          "id": 112,
+          "title": "Vercel",
+          "url": "https://vercel.com/dashboard",
+          "logo": "https://vercel.com/dashboard/favicon.ico",
+          "desc": "免费静态网页托管"
+        },
+        {
+          "id": 113,
+          "title": "Netlify",
+          "url": "https://www.netlify.com",
+          "logo": "https://www.netlify.com/favicon.ico",
+          "desc": "免费静态网页托管"
+        },
+        {
+          "id": 149,
+          "title": "Modal",
+          "url": "https://modal.com",
+          "logo": "https://modal.com/assets/favicon.svg",
+          "desc": "每月免费5$(风控严格)"
+        },
+        {
+          "id": 150,
+          "title": "Scalingo",
+          "url": "https://scalingo.com",
+          "logo": "https://scalingo.com/favicon.ico",
+          "desc": "法国家宽容器(风控严格)"
+        },
+        {
+          "id": 151,
+          "title": "Sevalla",
+          "url": "https://app.sevalla.com",
+          "logo": "https://sevalla.com/favicon.ico",
+          "desc": "绑卡免费10个月(风控严格)"
+        },
+        {
+          "id": 152,
+          "title": "Phala",
+          "url": "https://cloud.phala.network",
+          "logo": "https://cloud.phala.network/favicon.ico",
+          "desc": "免费400$(可用10个月)"
+        },
+        {
+          "id": 153,
+          "title": "Wasmer",
+          "url": "https://wasmer.io",
+          "logo": "https://wasmer.io/icons/favicon.svg",
+          "desc": "免费静态网页托管"
+        },
+        {
+          "id": 154,
+          "title": "Appwrite",
+          "url": "https://cloud.appwrite.io/console",
+          "logo": "https://appwrite.io/images/logos/logo.svg",
+          "desc": "免费多地区"
+        },
+        {
+          "id": 271,
+          "title": "SAP企业版",
+          "url": "https://emea.cockpit.btp.cloud.sap/cockpit/#",
+          "logo": "https://accounts.sap.com/ui/public/cached/tenant/v/1/favicon",
+          "desc": "SAP企业版登录入口"
+        },
+        {
+          "id": 272,
+          "title": "SAP试用版",
+          "url": "https://account.hanatrial.ondemand.com/trial/#/home/trial",
+          "logo": "https://accounts.sap.com/ui/public/cached/tenant/v/1/favicon",
+          "desc": "SAP试用版登录入口"
+        },
+        {
+          "id": 275,
+          "title": "Leaflow",
+          "url": "https://www.leafaas.com/dashboard",
+          "logo": "https://www.leafaas.com/assets/logo-BZUDIjc2.svg",
+          "desc": "docker容器平台"
+        },
+        {
+          "id": 276,
+          "title": "Zeabur",
+          "url": "https://dash.zeabur.com/projects",
+          "logo": "https://dash.zeabur.com/projects/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 279,
+          "title": "Databricks",
+          "url": "https://www.databricks.com",
+          "logo": "永久免费",
+          "desc": ""
+        },
+        {
+          "id": 281,
+          "title": "idx",
+          "url": "https://idx.google.com",
+          "logo": "https://www.gstatic.com/monospace/250314/macos-icon-192.png",
+          "desc": "Google IDX"
+        }
+      ],
+      "subMenus": [
+        {
+          "id": 1,
+          "name": "Game Server",
+          "order": 1,
+          "cards": [
+            {
+              "id": 202,
+              "title": "Adkynet",
+              "url": "https://manager.adkynet.com",
+              "logo": "https://www.adkynet.com/favicon.png",
+              "desc": "稳定的node/java/python容器(1月1续)"
+            },
+            {
+              "id": 212,
+              "title": "Daki",
+              "url": "https://dash.daki.cc/",
+              "logo": "https://dash.daki.cc/favicon.ico",
+              "desc": "游戏机"
+            },
+            {
+              "id": 213,
+              "title": "Crosmo",
+              "url": "https://host.crosmo.de",
+              "logo": "https://host.crosmo.de/storage/favicon.ico",
+              "desc": "游戏机"
+            },
+            {
+              "id": 214,
+              "title": "Flexynode",
+              "url": "https://flexynode.com",
+              "logo": "https://448d564e-e592-4849-b808-2fdf2cb6c5b1.svc.edge.scw.cloud/website/img/2.webp",
+              "desc": "64M nodejs/python玩具"
+            },
+            {
+              "id": 215,
+              "title": "Boxmineworld",
+              "url": "https://dash.boxmineworld.com",
+              "logo": "https://boxmineworld.com/images/favicon.png",
+              "desc": "游戏机"
+            },
+            {
+              "id": 216,
+              "title": "wispbyte",
+              "url": "https://wispbyte.com",
+              "logo": "https://wispbyte.com/assets/wispbyte_blue_nobg.webp",
+              "desc": "游戏机"
+            },
+            {
+              "id": 222,
+              "title": "Searcade",
+              "url": "https://searcade.com",
+              "logo": "https://448d564e-e592-4849-b808-2fdf2cb6c5b1.svc.edge.scw.cloud/website/img/2.webp",
+              "desc": "每10天需登录一次"
+            },
+            {
+              "id": 223,
+              "title": "Echohost",
+              "url": "https://client.echohost.org",
+              "logo": "https://client.echohost.org/storage/favicon.ico",
+              "desc": "游戏机"
+            },
+            {
+              "id": 224,
+              "title": "Embotic",
+              "url": "https://dash.embotic.xyz",
+              "logo": "https://dash.embotic.xyz/storage/icon.png",
+              "desc": "游戏机"
+            },
+            {
+              "id": 225,
+              "title": "Zenix",
+              "url": "https://dash.zenix.sg/dashboard",
+              "logo": "https://panel.zenix.sg/favicons/apple-touch-icon.png",
+              "desc": ""
+            },
+            {
+              "id": 226,
+              "title": "Waifly",
+              "url": "https://dash.waifly.com",
+              "logo": "https://waifly.com/images/favicon.png",
+              "desc": ""
+            },
+            {
+              "id": 227,
+              "title": "karlo",
+              "url": "https://karlo-hosting.com",
+              "logo": "https://karlo-hosting.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 228,
+              "title": "solar",
+              "url": "https://account.solarhosting.cc",
+              "logo": "https://account.solarhosting.cc/storage/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 229,
+              "title": "Berrynodes",
+              "url": "https://dash.berrynodes.com",
+              "logo": "https://dash.berrynodes.com/storage/icon.png",
+              "desc": ""
+            },
+            {
+              "id": 230,
+              "title": "Spaceify",
+              "url": "https://client.spaceify.eu",
+              "logo": "https://client.spaceify.eu/storage/logo.png",
+              "desc": "易风控"
+            },
+            {
+              "id": 231,
+              "title": "Freeserver",
+              "url": "https://dash.freeserver.tw/",
+              "logo": "https://dash.freeserver.tw/assets/freeserverv3.bb434095.png",
+              "desc": "台湾游戏机"
+            },
+            {
+              "id": 232,
+              "title": "Bot-hosting",
+              "url": "https://bot-hosting.net",
+              "logo": "https://bot-hosting.net/panel/assets/bothosting.91bb7fdd.png",
+              "desc": "需要赚金币续费"
+            },
+            {
+              "id": 233,
+              "title": "Atomic",
+              "url": "https://panel.atomicnetworks.co",
+              "logo": "https://cdn.wisp.gg/uploaded_assets/panel.atomicnetworks.co/c1146e9e03bfc07d80b4714ff0d3bc43a3cf071c2fdda161dd49dcd831fbecd8.png",
+              "desc": "稳定多年的游戏机"
+            },
+            {
+              "id": 239,
+              "title": "Boxmineworld",
+              "url": "https://dash.boxmineworld.com",
+              "logo": "https://dash.boxmineworld.com/favicon.ico",
+              "desc": "稳定的美国游戏机"
+            },
+            {
+              "id": 240,
+              "title": "Zampto",
+              "url": "https://hosting.zampto.net",
+              "logo": "https://zampto.net/assets/img/logo-icon-gradient.png",
+              "desc": "意大利游戏机"
+            },
+            {
+              "id": 273,
+              "title": "Altare",
+              "url": "https://altare.sh/dashboard",
+              "logo": "https://i.imgur.com/EZep3AC.png",
+              "desc": "多地区游戏机"
+            },
+            {
+              "id": 274,
+              "title": "Skybots",
+              "url": "https://skybots.tech/dashboard/mes-bots",
+              "logo": "https://skybots.tech/dashboard/mes-bots/favicon.ico",
+              "desc": "法国ISPnodejs玩具"
+            },
+            {
+              "id": 277,
+              "title": "Greathost",
+              "url": "https://greathost.es/dashboard",
+              "logo": "https://greathost.es/dashboard/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 278,
+              "title": "Lunes",
+              "url": "https://betadash.lunes.host",
+              "logo": "128m多环境小游戏机",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Software",
+      "order": 5,
+      "cards": [
+        {
+          "id": 37,
+          "title": "Hellowindows",
+          "url": "https://hellowindows.cn",
+          "logo": "https://hellowindows.cn/logo-s.png",
+          "desc": "windows系统及office下载"
+        },
+        {
+          "id": 38,
+          "title": "奇迹秀",
+          "url": "https://www.qijishow.com/down",
+          "logo": "https://www.qijishow.com/img/ico.ico",
+          "desc": "设计师的百宝箱"
+        },
+        {
+          "id": 39,
+          "title": "易破解",
+          "url": "https://www.ypojie.com",
+          "logo": "https://www.ypojie.com/favicon.ico",
+          "desc": "精品windows软件"
+        },
+        {
+          "id": 40,
+          "title": "Cracked Software",
+          "url": "https://topcracked.com",
+          "logo": "https://cdn.mac89.com/win_macxf_node/static/favicon.ico",
+          "desc": "windows破解软件"
+        },
+        {
+          "id": 90,
+          "title": "zTasker",
+          "url": "https://www.everauto.net",
+          "logo": "https://www.everauto.net/images/App32.png",
+          "desc": "定时|热键|事件|键鼠模拟|操作录制|自动化流程"
+        },
+        {
+          "id": 92,
+          "title": "incogniton",
+          "url": "https://incogniton.com/zh-hans",
+          "logo": "https://incogniton.com/zh-hans/favicon.ico",
+          "desc": "指纹浏览器(10个免费环境)"
+        },
+        {
+          "id": 116,
+          "title": "云萌Win10/11激活",
+          "url": "https://cmwtat.cloudmoe.com/cn.html",
+          "logo": "https://img.icons8.com/color/96/windows-10.png",
+          "desc": "windows系统激活工具"
+        },
+        {
+          "id": 122,
+          "title": "Zen-browser",
+          "url": "https://zen-browser.app",
+          "logo": "https://zen-browser.app/favicon.ico",
+          "desc": "超好用的一款浏览器"
+        },
+        {
+          "id": 123,
+          "title": "Adspower",
+          "url": "https://activity.adspower.com/ap/dist",
+          "logo": "https://activity.adspower.com/ap/dist/favicon.ico",
+          "desc": "指纹浏览器(3个免费环境)"
+        },
+        {
+          "id": 124,
+          "title": "Termora",
+          "url": "https://www.termora.app/downloads",
+          "logo": "https://www.termora.app/downloads/favicon.ico",
+          "desc": "简约好用的SSH软件"
+        },
+        {
+          "id": 125,
+          "title": "Cherry Studio",
+          "url": "https://www.cherry-ai.com",
+          "logo": "https://www.cherry-ai.com/assets/favicon-BmbgeFTf.png",
+          "desc": "Ai对话客户端"
+        },
+        {
+          "id": 126,
+          "title": "MusicFree",
+          "url": "https://musicfree.catcat.work",
+          "logo": "https://musicfree.catcat.work/favicon.ico",
+          "desc": "免费开源的音乐播放器"
+        },
+        {
+          "id": 127,
+          "title": "LXmusic",
+          "url": "https://lxmusic.toside.cn",
+          "logo": "https://lxmusic.toside.cn/img/logo.svg",
+          "desc": "免费开源的音乐播放器"
+        },
+        {
+          "id": 128,
+          "title": "UU远程",
+          "url": "https://uuyc.163.com",
+          "logo": "https://uuyc.163.com/favicon.ico",
+          "desc": "游戏级远控制(网易出品)"
+        },
+        {
+          "id": 130,
+          "title": "QtScrcpy",
+          "url": "https://github.com/barry-ran/QtScrcpy/releases/latest",
+          "logo": "https://img.icons8.com/color/96/android-os.png",
+          "desc": "免费开源的安卓投屏软件"
+        },
+        {
+          "id": 174,
+          "title": "小丸工具箱",
+          "url": "https://maruko.appinn.me",
+          "logo": "https://maruko.appinn.me/favicon.ico",
+          "desc": "非常好用的视频音频压缩软件"
+        },
+        {
+          "id": 175,
+          "title": "Beekeeper studio",
+          "url": "https://www.beekeeperstudio.io",
+          "logo": "https://www.beekeeperstudio.io/favicon.ico",
+          "desc": "免费开源的数据库管理软件"
+        },
+        {
+          "id": 176,
+          "title": "Navicat Premium",
+          "url": "https://pan.baidu.com/s/1HjfAn71Vgp-TeoY755TZOw?pwd=mc73",
+          "logo": "https://www.navicat.com.cn/images/Navicat_16_Premium_win_256x256.ico",
+          "desc": "头部数据库管理软件(此链接为破解版)"
+        },
+        {
+          "id": 177,
+          "title": "Geek Uninstaller",
+          "url": "https://geekuninstaller.com/download",
+          "logo": "https://geekuninstaller.com/download/favicon.ico",
+          "desc": "小巧轻便的卸载软件"
+        },
+        {
+          "id": 178,
+          "title": "Pixpin",
+          "url": "https://pixpin.cn",
+          "logo": "https://pixpin.cn/favicon.ico",
+          "desc": "非常不错的截图软件"
+        },
+        {
+          "id": 179,
+          "title": "Mem Reduct",
+          "url": "https://github.com/henrypp/memreduct/releases/latest",
+          "logo": "https://img.icons8.com/pulsar-gradient/48/memory-slot.png",
+          "desc": "内存自动清理"
+        },
+        {
+          "id": 217,
+          "title": "phpstudy",
+          "url": "https://www.xp.cn/phpstudy",
+          "logo": "https://www.xp.cn/favicon.ico",
+          "desc": "本地服务器环境管理"
+        },
+        {
+          "id": 234,
+          "title": "Requestly",
+          "url": "https://requestly.com",
+          "logo": "https://requestly.com/favicon.ico",
+          "desc": "api测试/抓包"
+        },
+        {
+          "id": 235,
+          "title": "Raylink",
+          "url": "https://www.raylink.live",
+          "logo": "https://www.raylink.live/logo.ico",
+          "desc": "远程控制"
+        }
+      ],
+      "subMenus": [
+        {
+          "id": 5,
+          "name": "Proxy",
+          "order": 1,
+          "cards": [
+            {
+              "id": 203,
+              "title": "V2rayN",
+              "url": "https://v2rayn.2dust.link",
+              "logo": "https://images.sftcdn.net/images/t_app-icon-m/p/a2c8f10a-f0e8-460b-a03c-d17953176ab8/2246704787/v2rayn-v2rayN-icon.png",
+              "desc": "最受欢迎的代理软件(支持多平台)"
+            },
+            {
+              "id": 204,
+              "title": "Mihomo Party",
+              "url": "https://mihomo.party",
+              "logo": "https://mihomo.party/favicon.ico",
+              "desc": "Mihomo内核最受欢迎的代理软件"
+            },
+            {
+              "id": 205,
+              "title": "GUI.for.SingBox",
+              "url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/latest",
+              "logo": "https://sing-box.sagernet.org/assets/icon.svg",
+              "desc": "第三方开源sing-box代理工具"
+            },
+            {
+              "id": 206,
+              "title": "FlClash",
+              "url": "https://github.com/chen08209/FlClash/releases/latest",
+              "logo": "data:image/png;base64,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",
+              "desc": "Clash系列人气代理软件"
+            },
+            {
+              "id": 207,
+              "title": "Karing",
+              "url": "https://karing.app/download",
+              "logo": "https://karing.app/img/favicon.ico",
+              "desc": "新一代全能型代理软件(适配多系统)"
+            },
+            {
+              "id": 208,
+              "title": "Nekobox",
+              "url": "https://nekobox.tools/nekoray",
+              "logo": "https://nekobox.tools/nekoray/favicon.ico",
+              "desc": "windows版本已停止为维护,谨慎使用"
+            },
+            {
+              "id": 209,
+              "title": "FlyClash",
+              "url": "https://github.com/GtxFury/FlyClash/releases/latest",
+              "logo": "https://raw.githubusercontent.com/GtxFury/FlyClash/main/public/logo.png",
+              "desc": "Mihomo内核新一代代理软件"
+            },
+            {
+              "id": 237,
+              "title": "ClashBox",
+              "url": "https://github.com/xiaobaigroup/ClashBox",
+              "logo": "https://clash.top/wp-content/uploads/2024/01/Clash.png",
+              "desc": "HarmonyOS NEXT的代理软件"
+            },
+            {
+              "id": 285,
+              "title": "GUI.for.Clash",
+              "url": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/latest",
+              "logo": "https://github.com/GUI-for-Cores/GUI.for.Clash/releases/latest/favicon.ico",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Macos",
+          "order": 2,
+          "cards": [
+            {
+              "id": 210,
+              "title": "Macwk",
+              "url": "https://www.macwk.com",
+              "logo": "https://www.macwk.com/favicon-32x32.ico",
+              "desc": "多年mac软件老站，精品Mac软件"
+            },
+            {
+              "id": 211,
+              "title": "Macsc",
+              "url": "https://mac.macsc.com",
+              "logo": "https://cdn.mac89.com/macsc_node/static/favicon.ico",
+              "desc": "精品Mac软件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Tools",
+      "order": 6,
+      "cards": [
+        {
+          "id": 43,
+          "title": "Argo Tunnel json获取",
+          "url": "https://json.zone.id",
+          "logo": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><defs><linearGradient id='grad1' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%23ff5722; stop-opacity:1' /><stop offset='100%' style='stop-color:%23ff9800; stop-opacity:1' /></linearGradient><filter id='shadow' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur in='SourceAlpha' stdDeviation='8' /><feOffset dx='5' dy='5' result='offsetblur' /><feFlood flood-color='rgba(0, 0, 0, 0.6)' /><feComposite in2='offsetblur' operator='in' /><feMerge><feMergeNode /><feMergeNode in='SourceGraphic' /></feMerge></filter></defs><rect width='100%' height='100%' fill='%23f5f5f5' /><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' font-family='Arial, sans-serif' font-size='180px' fill='url(%23grad1)' font-weight='bold' filter='url(%23shadow)'>J</text></svg>",
+          "desc": "cloudflared argo tunnel固定隧道json获取"
+        },
+        {
+          "id": 44,
+          "title": "base64工具",
+          "url": "https://www.qqxiuzi.cn/bianma/base64.htm",
+          "logo": "https://cdn.base64decode.org/assets/images/b64-180.webp",
+          "desc": "在线base64编码解码"
+        },
+        {
+          "id": 45,
+          "title": "二维码生成",
+          "url": "https://cli.im",
+          "logo": "https://img.icons8.com/fluency/96/qr-code.png",
+          "desc": "二维码生成工具"
+        },
+        {
+          "id": 46,
+          "title": "JS / PY / Shell混淆综合站",
+          "url": "https://eooce.dev",
+          "logo": "https://img.icons8.com/color/240/javascript--v1.png",
+          "desc": "在线Javascript代码混淆"
+        },
+        {
+          "id": 47,
+          "title": "Python混淆",
+          "url": "https://obf.eooce.com",
+          "logo": "https://img.icons8.com/color/240/python--v1.png",
+          "desc": "在线python代码混淆"
+        },
+        {
+          "id": 48,
+          "title": "Remove.photos",
+          "url": "https://remove.photos/zh-cn",
+          "logo": "https://img.icons8.com/doodle/192/picture.png",
+          "desc": "一键抠图"
+        },
+        {
+          "id": 55,
+          "title": "Pagespeed",
+          "url": "https://pagespeed.web.dev",
+          "logo": "https://www.gstatic.com/pagespeed/insights/ui/logo/favicon_48.png",
+          "desc": ""
+        },
+        {
+          "id": 87,
+          "title": "自动访问",
+          "url": "https://matte.ct8.pl",
+          "logo": "https://img.icons8.com/dusk/100/globe.png",
+          "desc": "自动访问保活管理系统"
+        },
+        {
+          "id": 88,
+          "title": "Cron-job",
+          "url": "https://console.cron-job.org/jobs",
+          "logo": "https://console.cron-job.org/logo192.png",
+          "desc": "定时自动访问网页"
+        },
+        {
+          "id": 89,
+          "title": "网址缩短",
+          "url": "https://short.ssss.nyc.mn",
+          "logo": "https://short.ssss.nyc.mn/asset/img/favicon.png",
+          "desc": ""
+        },
+        {
+          "id": 91,
+          "title": "Linuxmirrors",
+          "url": "https://linuxmirrors.cn",
+          "logo": "https://linuxmirrors.cn/assets/images/brand/svg/logo-light.svg",
+          "desc": ""
+        },
+        {
+          "id": 115,
+          "title": "Vocalremover",
+          "url": "https://vocalremover.org/",
+          "logo": "https://vocalremover.org/favicon.ico",
+          "desc": "声音分离"
+        },
+        {
+          "id": 117,
+          "title": "JSON工具",
+          "url": "https://www.json.cn",
+          "logo": "https://img.icons8.com/nolan/128/json.png",
+          "desc": "JSON格式化/校验"
+        },
+        {
+          "id": 120,
+          "title": "文件格式转换",
+          "url": "https://convertio.co/zh",
+          "logo": "https://convertio.co/zh/favicon.ico",
+          "desc": "超300种文件格式转换"
+        },
+        {
+          "id": 121,
+          "title": "视频在线下载",
+          "url": "https://tubedown.cn/youtube",
+          "logo": "https://tubedown.cn/youtube/favicon.ico",
+          "desc": "在线视频解析下载"
+        },
+        {
+          "id": 131,
+          "title": "it tools",
+          "url": "https://it.idev.dev",
+          "logo": "https://it.idev.dev/favicon.ico",
+          "desc": "集合多种小工具"
+        },
+        {
+          "id": 134,
+          "title": "emoji大全",
+          "url": "https://emoji6.com/emojiall",
+          "logo": "https://emoji6.com/emojiall/favicon.ico",
+          "desc": "各类目emoji"
+        },
+        {
+          "id": 135,
+          "title": "信用卡生成",
+          "url": "https://bincheck.io/zh/credit-card-generator",
+          "logo": "https://bincheck.io/assets/icons/apple-icon-60x60.png",
+          "desc": "信用卡生成器"
+        },
+        {
+          "id": 137,
+          "title": "Squoosh",
+          "url": "https://squoosh.app",
+          "logo": "https://squoosh.app/c/icon-large-maskable-c2078ced.png",
+          "desc": "图片无损压缩"
+        },
+        {
+          "id": 141,
+          "title": "Tool",
+          "url": "https://tool.lu/",
+          "logo": "https://tool.lu/favicon.ico",
+          "desc": "小工具"
+        },
+        {
+          "id": 145,
+          "title": "D1tools",
+          "url": "https://d1tools.com",
+          "logo": "https://d1tools.com/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 146,
+          "title": "Lumiproxy",
+          "url": "https://www.lumiproxy.com/zh-hans/online-proxy/proxysite",
+          "logo": "https://www.lumiproxy.com/zh-hans/online-proxy/proxysite/favicon.ico",
+          "desc": "在线网页住宅代理"
+        },
+        {
+          "id": 147,
+          "title": "Proxyshare",
+          "url": "https://www.proxyshare.com/zh/proxysite",
+          "logo": "https://www.proxyshare.com/zh/proxysite/favicon.ico",
+          "desc": "在线网页住宅代理"
+        },
+        {
+          "id": 148,
+          "title": "Dnsleaktest",
+          "url": "https://dnsleaktest.com",
+          "logo": "https://dnsleaktest.com/assets/favicon.ico",
+          "desc": "DNS泄露检测"
+        },
+        {
+          "id": 198,
+          "title": "Deobfuscator",
+          "url": "https://dev-coco.github.io/Online-Tools/JavaScript-Deobfuscator.html",
+          "logo": "https://dev-coco.github.io/Online-Tools/JavaScript-Deobfuscator.html/favicon.ico",
+          "desc": "JS反混淆"
+        },
+        {
+          "id": 200,
+          "title": "flexclip",
+          "url": "https://www.flexclip.com/cn/ai/",
+          "logo": "https://www.flexclip.com/cn/ai/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 220,
+          "title": "shell混淆",
+          "url": "https://zsh.hsk.sk",
+          "logo": "https://img.icons8.com/dusk/100/globe.png",
+          "desc": "shell混淆"
+        },
+        {
+          "id": 236,
+          "title": "Blackace",
+          "url": "https://blackace.app",
+          "logo": "https://blackace.app/imgs/favicon.ico",
+          "desc": "网站打包成app"
+        },
+        {
+          "id": 238,
+          "title": "PHP混淆加密",
+          "url": "https://www.toolnb.com/tools/phpcarbylamine.html",
+          "logo": "https://www.toolnb.com/tools/phpcarbylamine.html/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 283,
+          "title": "中文转码",
+          "url": "https://www.bchrt.com/tools/punycode-encoder/",
+          "logo": "https://www.bchrt.com/tools/punycode-encoder/favicon.ico",
+          "desc": ""
+        }
+      ],
+      "subMenus": [
+        {
+          "id": 6,
+          "name": "Free SMS",
+          "order": 1,
+          "cards": [
+            {
+              "id": 241,
+              "title": "smser",
+              "url": "https://smser.net",
+              "logo": "https://smser.net/img/smser.net/favicon-32x32.png",
+              "desc": ""
+            },
+            {
+              "id": 242,
+              "title": "freereceivesms",
+              "url": "https://www.freereceivesms.com",
+              "logo": "https://www.freereceivesms.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 243,
+              "title": "sms24",
+              "url": "https://sms24.me/en",
+              "logo": "https://sms24.me/en/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 244,
+              "title": "onlinesim",
+              "url": "https://onlinesim.io/ru/free_numbers",
+              "logo": "https://onlinesim.io/ru/free_numbers/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 245,
+              "title": "smsonline",
+              "url": "https://www.smsonline.cloud/zh",
+              "logo": "https://www.smsonline.cloud/zh/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 246,
+              "title": "receive-sms",
+              "url": "https://wetalkapp.com/receive-sms/",
+              "logo": "https://wetalkapp.com/receive-sms/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 247,
+              "title": "supercloudsms",
+              "url": "https://www.supercloudsms.com/country/usa/1.html",
+              "logo": "https://www.supercloudsms.com/static/img/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 248,
+              "title": "freephonenum",
+              "url": "https://freephonenum.com",
+              "logo": "https://freephonenum.com/favicon.ico",
+              "desc": "只有美国和加拿大号码"
+            },
+            {
+              "id": 249,
+              "title": "lubansms",
+              "url": "https://lubansms.com/receiveSms",
+              "logo": "https://lubansms.com/img/apple-touch-icon.png",
+              "desc": ""
+            },
+            {
+              "id": 250,
+              "title": "7sim",
+              "url": "http://7sim.net",
+              "logo": "https://7sim.net/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 251,
+              "title": "receiveasms",
+              "url": "https://www.receiveasms.com/",
+              "logo": "https://www.receiveasms.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 252,
+              "title": "receivesmsonline",
+              "url": "https://www.receivesmsonline.net",
+              "logo": "https://www.receivesmsonline.net/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 253,
+              "title": "sms-online",
+              "url": "https://sms-online.co",
+              "logo": "https://sms-online.co/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 254,
+              "title": "receivefreesms",
+              "url": "https://receivefreesms.net",
+              "logo": "https://receivefreesms.net/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 255,
+              "title": "receivesmsonline",
+              "url": "https://receivesmsonline.in/number",
+              "logo": "https://receivesmsonline.in/number/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 256,
+              "title": "sms-receive",
+              "url": "https://sms-receive.net",
+              "logo": "https://sms-receive.net/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 257,
+              "title": "jiemahao",
+              "url": "https://jiemahao.com",
+              "logo": "https://jiemahao.com/favicon.ico",
+              "desc": "接号码"
+            },
+            {
+              "id": 258,
+              "title": "bestsms",
+              "url": "https://bestsms.xyz",
+              "logo": "https://bestsms.xyz/static/yunji/imgs/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 259,
+              "title": "zusms",
+              "url": "https://www.zusms.com",
+              "logo": "https://www.zusms.com/favicon.ico",
+              "desc": "有云短信"
+            },
+            {
+              "id": 260,
+              "title": "mytrashmobile",
+              "url": "https://zh.mytrashmobile.com/numbers",
+              "logo": "https://static.mytrashmobile.com/assets/images/icons/favicons/apple-icon-60x60.png",
+              "desc": ""
+            },
+            {
+              "id": 261,
+              "title": "sms-japan",
+              "url": "https://sms-japan.com",
+              "logo": "https://sms-japan.com/static/smsjapan/images/favicon.png",
+              "desc": ""
+            },
+            {
+              "id": 262,
+              "title": "online-sim",
+              "url": "https://online-sim.pro/zh",
+              "logo": "https://online-sim.pro/zh/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 263,
+              "title": "temp-number",
+              "url": "https://temp-number.com",
+              "logo": "https://temp-number.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 264,
+              "title": "tiger-sms",
+              "url": "https://tiger-sms.shop/free",
+              "logo": "https://tiger-sms.shop/free/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 265,
+              "title": "jiema",
+              "url": "https://jiema.pub",
+              "logo": "https://clearcode.cn/static/tw/favicon.ico?v=2",
+              "desc": ""
+            },
+            {
+              "id": 266,
+              "title": "tempsmss",
+              "url": "https://tempsmss.com",
+              "logo": "https://tempsmss.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 267,
+              "title": "free-numbers",
+              "url": "https://sms-verification-number.com/free-numbers-cn/#activity",
+              "logo": "https://sms-verification-number.com/frontend/assets/img/logo.svg",
+              "desc": ""
+            },
+            {
+              "id": 268,
+              "title": "mianfeijiema",
+              "url": "https://www.mianfeijiema.com",
+              "logo": "https://www.mianfeijiema.com/static/picture/logo.png",
+              "desc": ""
+            },
+            {
+              "id": 269,
+              "title": "receive-smss",
+              "url": "https://receive-smss.com",
+              "logo": "https://receive-smss.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 270,
+              "title": "sms-man",
+              "url": "https://sms-man.com/cn/free-numbers",
+              "logo": "https://sms-man.com/cn/free-numbers/favicon.ico",
+              "desc": ""
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Other",
+          "order": 2,
+          "cards": [
+            {
+              "id": 284,
+              "title": "wallpaper",
+              "url": "https://haowallpaper.com",
+              "logo": "https://haowallpaper.com/favicon.ico",
+              "desc": "免费壁纸"
+            },
+            {
+              "id": 291,
+              "title": "theporndude",
+              "url": "https://theporndude.com/zh",
+              "logo": "https://theporndude.com/zh/favicon.ico",
+              "desc": "老司机"
+            },
+            {
+              "id": 292,
+              "title": "星空音乐",
+              "url": "https://www.vh.hk",
+              "logo": "https://www.vh.hk/favicon.ico",
+              "desc": "星空音乐"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Mail & Domain",
+      "order": 7,
+      "cards": [
+        {
+          "id": 49,
+          "title": "Gmail",
+          "url": "https://mail.google.com",
+          "logo": "https://img.icons8.com/fluency/48/gmail-new.png",
+          "desc": "Google邮箱"
+        },
+        {
+          "id": 50,
+          "title": "Outlook",
+          "url": "https://outlook.live.com",
+          "logo": "https://img.icons8.com/color/256/ms-outlook.png",
+          "desc": "微软Outlook邮箱"
+        },
+        {
+          "id": 51,
+          "title": "Proton Mail",
+          "url": "https://account.proton.me",
+          "logo": "https://account.proton.me/assets/apple-touch-icon-120x120.png",
+          "desc": "安全加密邮箱"
+        },
+        {
+          "id": 52,
+          "title": "临时域名邮箱",
+          "url": "https://temp-mail.io/zh",
+          "logo": "https://temp-mail.io/zh/favicon.ico",
+          "desc": "临时域名邮箱"
+        },
+        {
+          "id": 53,
+          "title": "雅虎邮箱",
+          "url": "https://mail.yahoo.com",
+          "logo": "https://img.icons8.com/color/240/yahoo--v2.png",
+          "desc": "雅虎邮箱"
+        },
+        {
+          "id": 54,
+          "title": "10分钟临时邮箱",
+          "url": "https://linshiyouxiang.net",
+          "logo": "https://linshiyouxiang.net/static/index/zh/images/favicon.ico",
+          "desc": "10分钟临时邮箱"
+        },
+        {
+          "id": 155,
+          "title": "2925无限邮箱",
+          "url": "https://www.2925.com",
+          "logo": "https://www.2925.com/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 156,
+          "title": "风车临时邮箱",
+          "url": "https://mail.xoxome.online/dashboard",
+          "logo": "https://mail.xoxome.online/logo.png",
+          "desc": "可长期使用的临时邮箱"
+        },
+        {
+          "id": 157,
+          "title": "88完美邮箱",
+          "url": "https://mail.88.com/mail/#/home",
+          "logo": "data:image/png;base64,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",
+          "desc": ""
+        },
+        {
+          "id": 158,
+          "title": "临时edu邮箱",
+          "url": "https://tempmail.edu.kg",
+          "logo": "https://tempmail.edu.kg/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 159,
+          "title": "Tempmail",
+          "url": "https://tempmail.plus/zh/",
+          "logo": "https://tempmail.plus/zh/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 160,
+          "title": "临时邮箱",
+          "url": "https://22.do/zh",
+          "logo": "https://22.do/assets/images/logo.png",
+          "desc": ""
+        },
+        {
+          "id": 162,
+          "title": "nyc.mn域名",
+          "url": "https://dash.publiczone.org/dashboard",
+          "logo": "https://dot.nyc.mn/wp-content/uploads/2024/09/nycmnicon-150x150.png",
+          "desc": "免费二级域名(已取消免费)"
+        },
+        {
+          "id": 163,
+          "title": "HiDNS",
+          "url": "https://www.hidoha.net",
+          "logo": "https://www.hidoha.net/themes/huraga/assets/favicon.ico",
+          "desc": "免费二级域名"
+        },
+        {
+          "id": 164,
+          "title": "dpdns域名",
+          "url": "https://dash.domain.digitalplat.org",
+          "logo": "https://dash.domain.digitalplat.org/static/img/logo.jpg",
+          "desc": "免费二级域名(dpdns.org/xx.kg/us.kg)"
+        },
+        {
+          "id": 165,
+          "title": "l53",
+          "url": "https://customer.l53.net",
+          "logo": "https://customer.l53.net/favicon.ico",
+          "desc": "ggff.net免费二级域名"
+        },
+        {
+          "id": 166,
+          "title": "mffac临时邮箱",
+          "url": "https://www.mffac.com/moe",
+          "logo": "https://www.mffac.com/moe/favicon.ico",
+          "desc": "mffac临时邮箱"
+        },
+        {
+          "id": 167,
+          "title": "zabc.net",
+          "url": "https://zabc.net/dashboard",
+          "logo": "https://zoneabc.net/logo.svg",
+          "desc": "免费zabc.net二级域名(不可托管cloudflared)"
+        },
+        {
+          "id": 168,
+          "title": "eu.org",
+          "url": "https://nic.eu.org",
+          "logo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAbCAMAAAAqGX2oAAABHVBMVEX////+/v7y8vrJyfuysvu5ufXb2+zz8/Ph4f3V1fD29vbn5/7b2/1LS/4AAP8JCfInJ/ybm9Lj4+P9/f2dnfxVVdLGxsZERN+9vb35+flTU/4hIaJoaG2CgqgdHfeenqwhIcasrKwVFdeamprU1P1NTXe6usl3d/BWVrDb29sTE/8pKbqVlfjAwPYqKphYWKdoaJNgYHvDw9rR0dHu7u5qavc6OuGsrNdBQf6UlLRiYtArK/O6uvu1tbVYWOs0NJeUlJTo6PRDQ7UVFeOYmLBubqZ4eH2AgJFiYv6RkcNra+gTE8ZHR4pTU8OKivs6Oo9OTls1NXuFhfxHR3MwMLZJSaiJidS+vuQtLdx5ebpyco9wcPp/f961tc8vL8rqBA7bAAAB0ElEQVR4AX2R1YLbMBREpTB1lOpmXcthjkMLXmZmZv7/z6i8crneebl0RCMWiLPPFInG4okkZ6loOsOz0bRO/1DuCwTyXyUVMGFRDN9s9ed6B8VSOV+pJguo1VUMjWbmD6AF0e4kuui5IUAcQL/fx8Ae/h8YQYwntaasECAHTFvuzIw3W/BnXQNkWz8fk5nD/MJoUSzJOLA8XDHAKubXgo14Yh2A2Nic3dJJYzsA+jubSWak3N29qf26JHKXpvbXqge+DxETjCgp5WyG62RWzqqkSU0wUqlWbktxRtlsMtL6sDqSy81uZbfMHqlDAIva6shK/8iBb3VWh/Xj/rJHxuqT0zOI3Vk6hBC1wXY9cw5xMaG9WyNj9aXtOtj2qIv+1aZtyUge46bnBMAqdvZn6Rq1NXWNxr4k4tk+bjw6D4AY9It1VatrYFD376WBtvsTiELoHeZ0pYFb++Naedx5GScAIos4m4n3+zcW/QB0Urk/FwFADyvooz/enP0J8IQD1B4DgGU6T3e96aYknt571i/XUt7S8+Y6bg3A1KzrySTpRErzg7GXVyuxiAuLmBHn7A+1KnAW0ShJFqLM2/L7+92+pVgo4VraUcXCxYnIj98B87hF++6opGsAAAAASUVORK5CYII=",
+          "desc": "免费eu.org二级域名(已停止注册)"
+        },
+        {
+          "id": 169,
+          "title": "zone.id",
+          "url": "https://my.zone.id/subdomains",
+          "logo": "https://autz.org/uploads/a8ia2qkiq.webp",
+          "desc": "免费zone.id二级域名(不可托管cloudflared)"
+        },
+        {
+          "id": 170,
+          "title": "Spaceship",
+          "url": "https://www.spaceship.com",
+          "logo": "https://spaceship-cdn.com/static/spaceship/favicon/spaceship-icon.svg",
+          "desc": "实惠的域名服务商"
+        },
+        {
+          "id": 171,
+          "title": "DNSHE",
+          "url": "https://my.dnshe.com/clientarea.php",
+          "logo": "https://my.dnshe.com/clientarea.php/favicon.ico",
+          "desc": "永久免费免费域名"
+        },
+        {
+          "id": 172,
+          "title": "Godaddy",
+          "url": "https://www.godaddy.com",
+          "logo": "https://img6.wsimg.com/ux-assets/favicon/favicon-32x32.png",
+          "desc": "全球最大的域名服务商(域名较贵)"
+        },
+        {
+          "id": 173,
+          "title": "Namesilo",
+          "url": "https://www.namesilo.com",
+          "logo": "https://www.namesilo.com/favicon.ico",
+          "desc": "实惠的域名"
+        },
+        {
+          "id": 286,
+          "title": "netlib.re",
+          "url": "https://www.netlib.re",
+          "logo": "https://www.netlib.re/favicon.ico",
+          "desc": "永久免费二级域名"
+        },
+        {
+          "id": 287,
+          "title": "Namecheap",
+          "url": "https://www.namecheap.com",
+          "logo": "https://www.namecheap.com/favicon.ico",
+          "desc": "头部域名服务商"
+        },
+        {
+          "id": 288,
+          "title": "gv.uy",
+          "url": "https://nic.gv.uy",
+          "logo": "https://nic.gv.uy/favicon.ico",
+          "desc": "永久免费二级域名"
+        },
+        {
+          "id": 293,
+          "title": "NN.KG",
+          "url": "https://www.idc.lc/",
+          "logo": "https://www.idc.lc/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 294,
+          "title": "VPS8",
+          "url": "https://vps8.zz.cd",
+          "logo": "https://vps8.zz.cd/favicon.ico",
+          "desc": "提供域名托管服务，支持根域名cname"
+        },
+        {
+          "id": 321,
+          "title": "indevs.in域名",
+          "url": "https://domain.stackryze.com/my-domains",
+          "logo": "https://domain.stackryze.com/my-domains/favicon.ico",
+          "desc": ""
+        }
+      ],
+      "subMenus": []
+    },
+    {
+      "id": 11,
+      "name": "Dev",
+      "order": 8,
+      "cards": [
+        {
+          "id": 196,
+          "title": "igoutu",
+          "url": "https://igoutu.cn/icons",
+          "logo": "https://goodies.icons8.com/web/common/header/logo/logo-icons8.svg",
+          "desc": "免费icon图标"
+        },
+        {
+          "id": 197,
+          "title": "iconfont",
+          "url": "https://www.iconfont.cn/",
+          "logo": "https://www.iconfont.cn/favicon.ico",
+          "desc": "阿里矢量图标库"
+        },
+        {
+          "id": 199,
+          "title": "uiverse",
+          "url": "https://uiverse.io/elements",
+          "logo": "https://uiverse.io/favicon-32x32.png",
+          "desc": "UI组件库"
+        },
+        {
+          "id": 201,
+          "title": "vueform",
+          "url": "https://vueform.com",
+          "logo": "https://vueform.com/favicon.ico",
+          "desc": "vue UI组件"
+        },
+        {
+          "id": 218,
+          "title": "ghproxy",
+          "url": "https://ghproxy.eooce.xx.kg",
+          "logo": "data:image/svg+xml,%0A<svg%20xmlns%3D\"http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg\"%20width%3D\"32\"%20height%3D\"32\"%20viewBox%3D\"0%200%2024%2024\"%20fill%3D\"none\"%20stroke%3D\"%23FBBF24\"%20stroke-width%3D\"2\"%20stroke-linecap%3D\"round\"%20stroke-linejoin%3D\"round\">%0A%20%20<path%20d%3D\"M13%202L3%2014h9l-1%208%2010-12h-9l1-8z\"><%2Fpath>%0A<%2Fsvg>",
+          "desc": "github加速"
+        },
+        {
+          "id": 221,
+          "title": "vitepress",
+          "url": "https://vitejs.cn/vitepress/",
+          "logo": "https://vitejs.cn/vitepress/vitepress-logo-mini.svg",
+          "desc": "Markdown生成静态文档站点"
+        },
+        {
+          "id": 282,
+          "title": "icon",
+          "url": "https://icon-sets.iconify.design",
+          "logo": "https://icon-sets.iconify.design/favicon.svg",
+          "desc": "icon图标"
+        },
+        {
+          "id": 289,
+          "title": "美国免税州地址生成",
+          "url": "https://usaddressgen.com/tax-free-address/",
+          "logo": "https://usaddressgen.com/tax-free-address/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 290,
+          "title": "美国各州区号对照表",
+          "url": "https://amon.org/usphone",
+          "logo": "https://amon.org/usphone/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 295,
+          "title": "免费Socks5代理池",
+          "url": "https://proxy.scdn.io",
+          "logo": "https://proxy.scdn.io/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 314,
+          "title": "Gasp",
+          "url": "https://gsap.com",
+          "logo": "https://gsap.com/favicon.ico",
+          "desc": "前端高级动画"
+        },
+        {
+          "id": 315,
+          "title": "morphicons",
+          "url": "https://www.morphicons.com",
+          "logo": "https://www.morphicons.com/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 319,
+          "title": "svgviewer",
+          "url": "https://www.svgviewer.dev",
+          "logo": "https://www.svgviewer.dev/favicon.ico",
+          "desc": ""
+        },
+        {
+          "id": 322,
+          "title": "在线代理",
+          "url": "https://shifter.io/cn/web-proxy",
+          "logo": "https://shifter.io/cn/web-proxy/favicon.ico",
+          "desc": ""
+        }
+      ],
+      "subMenus": [
+        {
+          "id": 8,
+          "name": "中转站",
+          "order": 1,
+          "cards": [
+            {
+              "id": 296,
+              "title": "P0",
+              "url": "https://p0.systems",
+              "logo": "https://p0.systems/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 297,
+              "title": "codecraftapi",
+              "url": "https://codecraftapi.com/?ref=CCEHATSE",
+              "logo": "https://codecraftapi.com/?ref=CCEHATSE/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 298,
+              "title": "cline",
+              "url": "https://app.cline.bot",
+              "logo": "https://app.cline.bot/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 299,
+              "title": "B.AI",
+              "url": "https://chat.b.ai/chat?invite_code=66PHRX",
+              "logo": "https://chat.b.ai/chat?invite_code=66PHRX/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 300,
+              "title": "aihubmix",
+              "url": "https://console.aihubmix.com",
+              "logo": "https://console.aihubmix.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 301,
+              "title": "AMD",
+              "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+              "logo": "https://developer.amd.com.cn/radeon/tokenfactory/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 302,
+              "title": "tokenharbor",
+              "url": "https://tokenharbor.ai",
+              "logo": "https://tokenharbor.ai/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 303,
+              "title": "claudemix",
+              "url": "https://www.claudemix.com/sign-up?aff=RfMV",
+              "logo": "https://www.claudemix.com/sign-up?aff=RfMV/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 304,
+              "title": "Openrouter",
+              "url": "https://nex.sii.edu.cn",
+              "logo": "https://nex.sii.edu.cn/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 305,
+              "title": "sensenova",
+              "url": "https://platform.sensenova.cn",
+              "logo": "https://platform.sensenova.cn/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 306,
+              "title": "Y-api",
+              "url": "https://y-api.bestvirtualgoods.com",
+              "logo": "https://y-api.bestvirtualgoods.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 307,
+              "title": "m365",
+              "url": "https://m365.cloud.microsoft",
+              "logo": "https://m365.cloud.microsoft/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 308,
+              "title": "Agnes",
+              "url": "https://platform.agnes-ai.com",
+              "logo": "https://platform.agnes-ai.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 309,
+              "title": "freebuff",
+              "url": "https://freebuff.com",
+              "logo": "https://freebuff.com/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 310,
+              "title": "freemodel",
+              "url": "https://freemodel.dev/invite/FRE-df23b42e",
+              "logo": "https://freemodel.dev/invite/FRE-df23b42e/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 311,
+              "title": "inceptionlabs",
+              "url": "https://platform.inceptionlabs.ai",
+              "logo": "https://platform.inceptionlabs.ai/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 312,
+              "title": "bynara",
+              "url": "https://router.bynara.id",
+              "logo": "https://router.bynara.id/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 313,
+              "title": "NVIDIA",
+              "url": "https://build.nvidia.com/models",
+              "logo": "https://build.nvidia.com/models/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 317,
+              "title": "anyrouter",
+              "url": "https://anyrouter.top/register?aff=Vvye",
+              "logo": "https://anyrouter.top/register?aff=Vvye/favicon.ico",
+              "desc": ""
+            },
+            {
+              "id": 318,
+              "title": "doulor",
+              "url": "https://cloud.doulor.cn/d",
+              "logo": "https://cloud.doulor.cn/d/favicon.ico",
+              "desc": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "friends": [
+    {
+      "id": 1,
+      "title": "Noodseek图床",
+      "url": "https://www.nodeimage.com",
+      "logo": "https://www.nodeseek.com/static/image/favicon/favicon-32x32.png"
+    },
+    {
+      "id": 4,
+      "title": "Serv00 status",
+      "url": "https://status.eooce.com",
+      "logo": "https://www.serv00.com/static/ct8/img/logo.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Serv00自动安装面板",
+      "url": "https://serv00.eooce.com",
+      "logo": "https://www.serv00.com/static/ct8/img/logo.jpg"
+    },
+    {
+      "id": 8,
+      "title": "ip6.arpa自动添加SSL证书",
+      "url": "https://ssl.eooce.xx.kg",
+      "logo": ""
+    }
+  ]
+}
