@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=0">
+    <title>老王导航-个人专属导航页-Navitem</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <meta name="description" content="个人导航页面，提供常用网站链接和工具集合，让您快速访问常用资源" />
+    <meta name="keywords" content="导航,书签,常用网站,工具集合,个人导航,快速访问" />
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body style="margin:0;padding:0;background:#222;">
+    <div id="app">
+      <div class="home-container">
+        <div class="menu-bar-fixed">
+          <nav class="menu-bar" id="menu-bar" aria-label="分类导航"></nav>
+        </div>
+
+        <div class="search-section">
+          <div class="search-box-wrapper">
+            <div class="search-engine-select" id="search-engine-select">
+              <button type="button" class="engine-btn active" data-engine="google">Google</button>
+              <button type="button" class="engine-btn" data-engine="baidu">百度</button>
+              <button type="button" class="engine-btn" data-engine="bing">Bing</button>
+              <button type="button" class="engine-btn" data-engine="github">github</button>
+              <button type="button" class="engine-btn" data-engine="site">站内</button>
+            </div>
+            <div class="search-container">
+              <input
+                id="search-input"
+                type="text"
+                placeholder="Google 搜索..."
+                class="search-input"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="搜索"
+              />
+              <button id="clear-btn" class="clear-btn" aria-label="清空" title="clear" hidden>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+              </button>
+              <button id="search-btn" class="search-btn" title="search" aria-label="搜索">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <div id="site-search-hint" class="site-search-hint" hidden></div>
+          </div>
+        </div>
+
+        <div id="error-banner" class="error-banner" hidden></div>
+
+        <div class="container card-grid" id="card-grid"></div>
+
+        <footer class="footer">
+          <div class="footer-content">
+            <button id="friend-link-btn" class="friend-link-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+              友情链接
+            </button>
+            <p class="copyright">Copyright © 2025 Nav-Item | <a href="https://github.com/eooce/Nav-Item" target="_blank" rel="noopener" class="footer-link">Powered by eooce</a></p>
+          </div>
+        </footer>
+
+        <!-- 友情链接弹窗 -->
+        <div id="friend-modal" class="modal-overlay" hidden>
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3>友情链接</h3>
+              <button id="modal-close" class="close-btn" aria-label="关闭">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 6L6 18M6 6l12 12"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="modal-body">
+              <div class="friend-links-grid" id="friend-links-grid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./assets/app.js" defer></script>
+  </body>
+</html>
