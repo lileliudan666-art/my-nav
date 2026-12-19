@@ -378,9 +378,9 @@
 
   function updateSearchHint(count) {
     var q = state.query.trim();
-    if (state.engine.name === 'site' && q) {
+    if (state.engine.name === 'site' && q && count > 0) {
       els.hint.hidden = false;
-      els.hint.textContent = count > 0 ? '全站匹配到 ' + count + ' 个结果' : '未找到相关内容';
+      els.hint.textContent = '全站匹配到 ' + count + ' 个结果';
     } else {
       els.hint.hidden = true;
       els.hint.textContent = '';
@@ -465,7 +465,7 @@
     grid.innerHTML = '';
 
     if (cards.length === 0) {
-      if (state.query.trim() && state.engine.name === 'site') {
+      if (state.query.trim()) {
         var empty = document.createElement('div');
         empty.className = 'empty-state';
         empty.textContent = '未找到相关内容';
