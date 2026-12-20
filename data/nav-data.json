@@ -11,6 +11,27 @@
       "order": 1,
       "cards": [
         {
+          "id": 323,
+          "title": "Hermes 网关",
+          "url": "https://hermes.yunding.us.ci",
+          "logo": "https://lileliudan666-art.github.io/my-nav/assets/default-favicon.png",
+          "desc": "自建 Hermes Agent 网关（需登录）"
+        },
+        {
+          "id": 324,
+          "title": "Skyfall Stack",
+          "url": "https://lileliudan666-art.github.io/skyfall-stack/",
+          "logo": "https://lileliudan666-art.github.io/my-nav/assets/default-favicon.png",
+          "desc": "Cloud9 × JetBrains 黑客松演示页"
+        },
+        {
+          "id": 325,
+          "title": "CFNext 面板",
+          "url": "https://blog.pojia.us.ci/p028de3c27923",
+          "logo": "https://lileliudan666-art.github.io/my-nav/assets/default-favicon.png",
+          "desc": "代理节点管理面板登录页"
+        },
+        {
           "id": 1,
           "title": "Notification",
           "url": "https://notification.eooce.xx.kg",
